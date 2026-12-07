@@ -1,20 +1,42 @@
 [project]
 name = "scraping-provenance"
 version = "0.1.0"
-description = "Add your description here"
+description = "A companion project for the ScrapingBee tutorial on tamper-evident data lineage in Python web scraping pipelines."
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 authors = [
     { name = "bodrovis", email = "elskruk@proton.me" }
 ]
 requires-python = ">=3.15"
+keywords = [
+    "web-scraping",
+    "data-lineage",
+    "data-provenance",
+    "data-integrity",
+    "merkle-tree",
+    "cryptography",
+    "content-addressed-storage",
+    "tamper-evident",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security :: Cryptography",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
 dependencies = [
     "beautifulsoup4>=4.15.0",
     "cryptography>=50.0.2",
     "requests>=2.34.2",
 ]
 
-[project.scripts]
-scraping-provenance = "scraping_provenance:main"
+[project.urls]
+Homepage = "https://github.com/bodrovis-learning/ScrapingBee-Scraping-Provenance"
+Repository = "https://github.com/bodrovis-learning/ScrapingBee-Scraping-Provenance"
+Tutorial = "https://www.scrapingbee.com/blog/web-scraping-data-lineage-provenance/"
+Issues = "https://github.com/bodrovis-learning/ScrapingBee-Scraping-Provenance/issues"
 
 [build-system]
 requires = ["uv_build>=0.13.9,<0.14.0"]
